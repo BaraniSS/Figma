@@ -1,5 +1,5 @@
 # Ex09 Event Registration Web Application
-# Date:07\12\2026
+# Date:08/122026
 # AIM:
 To design, develop and deploy a web application for event registration.
 
@@ -25,93 +25,88 @@ Validate the HTML and CSS code.
 ## Step 6:
 Publish the website in the given URL.
 
-# CODE
-index.html
+# DESIGN TOOL:
+Figma
+
+# CODE:
 ```
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Event Registration</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+html 
 
-    <div class="container">
-        <h1>College Tech Fest 2026</h1>
-        <p>Register now for our exciting event!</p>
+<div class="container--0-">
+  <img src="logo.png">
+<img src="img.png">
+  <div class="text-0-1-2">Date: 09/01/26</div>
+  <div class="text-0-1-3">Event day - 2</div>
+  <div class="text-0-1-4">venue - sec campus</div>
+  <div class="text-0-1-6">EVENTS</div>
+  <div class="text-0-1-7">REGISTER NOW</div>
+</div>
 
-        <form id="eventForm">
-            <input type="text" placeholder="Your Name" required>
-            <input type="email" placeholder="Your Email" required>
-            <input type="tel" placeholder="Phone Number" required>
-            
-            <select required>
-                <option value="">Select Department</option>
-                <option>CSE</option>
-                <option>ECE</option>
-                <option>IT</option>
-                <option>EEE</option>
-            </select>
+css 
 
-            <button type="submit">Register Now</button>
-        </form>
-    </div>
-
-    <script src="script.js"></script>
-</body>
-</html>
-```
-script.js
-```
-document.getElementById("eventForm")
-.addEventListener("submit", function(event) {
-
-    event.preventDefault();
-
-    alert("Registration Successful!");
-
-});
-```
-style.css
-```
-body {
-    font-family: Arial;
-    background: #eaf0ff;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
+.container--0- {
+  position: absolute;
+  left: -568px;
+  top: 18px;
+  width: 402px;
+  height: 874px;
+  background-color: #000000;
+  justify-content: start;
+  align-items: start;
 }
-
-.container {
-    background: white;
-    padding: 30px;
-    width: 350px;
-    text-align: center;
-    border-radius: 15px;
+.text-0-1-2 {
+  width: 180px;
+  height: 34px;
+  color: #ffffff;
+  font-size: 30px;
+  font-family: Times New Roman, "Regular";
+  font-weight: 400;
+  text-align: left;
+  vertical-align: top;
 }
-
-input, select {
-    width: 90%;
-    padding: 12px;
-    margin: 10px;
+.text-0-1-3 {
+  width: 258px;
+  height: 55px;
+  color: #ffffff;
+  font-size: 48px;
+  font-family: Times New Roman, "Regular";
+  font-weight: 400;
+  text-align: left;
+  vertical-align: top;
 }
-
-button {
-    background: blue;
-    color: white;
-    padding: 12px 25px;
-    border: none;
-    cursor: pointer;
-    border-radius: 5px;
+.text-0-1-4 {
+  width: 282px;
+  height: 41px;
+  color: #ffffff;
+  font-size: 36px;
+  font-family: Times New Roman, "Regular";
+  font-weight: 400;
+  text-align: left;
+  vertical-align: top;
+}
+.text-0-1-6 {
+  width: 139px;
+  height: 41px;
+  color: #ffffff;
+  font-size: 36px;
+  font-family: Times New Roman, "Regular";
+  font-weight: 400;
+  text-align: center;
+  vertical-align: top;
+}
+.text-0-1-7 {
+  width: 268px;
+  height: 41px;
+  color: #ffffff;
+  font-size: 36px;
+  font-family: Times New Roman, "Regular";
+  font-weight: 400;
+  text-align: center;
+  vertical-align: top;
 }
 ```
-
 # OUTPUT:
-
-
-<img width="1109" height="896" alt="Gemini_Generated_Image_84dkgr84dkgr84dk" src="https://github.com/user-attachments/assets/a31b525c-90aa-4ad9-84a5-0062082c5681" />
-
+<img width="1047" height="558" alt="image" src="https://github.com/user-attachments/assets/35038bfa-a9d5-4c08-a75e-b189a7ba618a" />
 
 # RESULT:
 The program to design, develop and deploy a web application for event registration is completed successfully.
